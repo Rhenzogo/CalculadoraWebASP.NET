@@ -6,11 +6,4 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
-  <ItemGroup>
-    <Compile Remove="CalculadoraTests\**" />
-    <Content Remove="CalculadoraTests\**" />
-    <EmbeddedResource Remove="CalculadoraTests\**" />
-    <None Remove="CalculadoraTests\**" />
-  </ItemGroup>
-
 </Project>
